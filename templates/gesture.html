@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gesture Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Hand Gesture + Body Pose Detection</h1>
+        <p>Live webcam detection using MediaPipe</p>
+
+        <div id="result">
+            <img src="{{ url_for('gesture.gesture_feed') }}" style="width:100%; border-radius:16px;">
+        </div>
+
+        <div style="margin-top: 25px; text-align: center;">
+            <a href="/" style="color:#93c5fd; font-weight:bold; text-decoration:none;">
+                Back to Talking Face Generator
+            </a>
+        </div>
+    </div>
+</body>
+</html>

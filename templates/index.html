@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Talking Face Generator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>AI Talking Face Generator</h1>
+        <p>Upload image, choose voice, choose quality</p>
+
+        <div>
+            <label for="image">Upload Image</label>
+            <input type="file" id="image" name="image" accept="image/*" required>
+
+            <label for="text">Enter Text</label>
+            <textarea id="text" name="text" placeholder="Enter text here..." required></textarea>
+
+            <label for="voice_type">Voice Type</label>
+            <select id="voice_type">
+                <option value="female" selected>Female</option>
+                <option value="male">Male</option>
+            </select>
+
+            <label for="quality">Quality</label>
+            <select id="quality">
+                <option value="fast" selected>Fast</option>
+                <option value="hq">High Quality</option>
+            </select>
+
+            <button id="generateBtn" type="button">Generate</button>
+        </div>
+
+        <div id="status"></div>
+        <div id="result"></div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}?v=10"></script>
+</body>
+</html>

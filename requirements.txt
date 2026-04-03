@@ -1,0 +1,4 @@
+Flask
+gTTS
+opencv-python
+numpy
